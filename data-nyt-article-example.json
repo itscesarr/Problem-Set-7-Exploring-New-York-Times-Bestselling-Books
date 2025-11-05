@@ -1,0 +1,94 @@
+{
+  "abstract": "Scientists say that the fossil of a close relative of Tyrannosaur rex bolsters their case for a distinctive southern population of the fearsome dinosaurs.",
+  "web_url": "https://www.nytimes.com/2024/09/25/science/tyrannosaur-fossil-mexico.html",
+  "snippet": "Scientists say that the fossil of a close relative of Tyrannosaur rex bolsters their case for a distinctive southern population of the fearsome dinosaurs.",
+  "lead_paragraph": "The pile of crumbling dinosaur bones languished in a drawer at the Museo del Desierto in Saltillo, Mexico, for two decades.",
+  "source": "The New York Times",
+  "headline": {
+    "main": "A Leggy Tyrannosaur Emerges From a Mexican Desert",
+    "kicker": "Trilobites",
+    "content_kicker": null,
+    "print_headline": "Mexican Marvel: Connecting Some Very Dry Bones to a Leggy Cousin of the T. Rex",
+    "name": null,
+    "seo": null,
+    "sub": null
+  },
+  "keywords": [
+    {
+      "name": "subject",
+      "value": "Dinosaurs",
+      "rank": 1,
+      "major": "N"
+    },
+    {
+      "name": "subject",
+      "value": "Fossils",
+      "rank": 2,
+      "major": "N"
+    },
+    {
+      "name": "glocations",
+      "value": "Mexico",
+      "rank": 3,
+      "major": "N"
+    },
+    {
+      "name": "subject",
+      "value": "Paleontology",
+      "rank": 4,
+      "major": "N"
+    },
+    {
+      "name": "subject",
+      "value": "Research",
+      "rank": 5,
+      "major": "N"
+    },
+    {
+      "name": "glocations",
+      "value": "Coahuila (Mexico)",
+      "rank": 6,
+      "major": "N"
+    },
+    {
+      "name": "organizations",
+      "value": "Fossil Studies (Journal)",
+      "rank": 7,
+      "major": "N"
+    },
+    {
+      "name": "subject",
+      "value": "your-feed-science",
+      "rank": 8,
+      "major": "N"
+    },
+    {
+      "name": "subject",
+      "value": "your-feed-animals",
+      "rank": 9,
+      "major": "N"
+    }
+  ],
+  "pub_date": "2024-09-25T16:00:11+0000",
+  "document_type": "article",
+  "news_desk": "Science",
+  "section_name": "Science",
+  "byline": {
+    "original": "By Asher Elbein",
+    "person": [
+      {
+        "firstname": "Asher",
+        "middlename": null,
+        "lastname": "Elbein",
+        "qualifier": null,
+        "title": null,
+        "role": "reported",
+        "organization": "",
+        "rank": 1
+      }
+    ],
+    "organization": null
+  },
+  "type_of_material": "News",
+  "word_count": 740
+}

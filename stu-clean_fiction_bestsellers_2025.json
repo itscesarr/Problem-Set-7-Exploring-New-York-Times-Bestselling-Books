@@ -1,0 +1,3617 @@
+[
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-09-21",
+    "published_date": "2025-09-28",
+    "next_published_date": "2025-10-05",
+    "bestsellers_date": "2025-09-13",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/67d0876f-a648-51e2-b691-48d951653b64",
+    "books": [
+      {
+        "author": "Dan Brown",
+        "description": "As he searches for the missing noetic scientist he has been seeing, Robert Langdon discovers something regarding a secret project.",
+        "price": 46.19,
+        "publisher": "Doubleday",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "THE SECRET OF SECRETS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780385546898"
+          }
+        ]
+      },
+      {
+        "author": "R.F. Kuang",
+        "description": "A pair of rival graduate students descend into the underworld to save their late professor and secure his recommendation.",
+        "price": 37.24,
+        "publisher": "Harper Voyager",
+        "rank": 2,
+        "rank_last_week": 1,
+        "title": "KATABASIS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063021471"
+          }
+        ]
+      },
+      {
+        "author": "J.D. Robb",
+        "description": "The 61st book of the In Death series. Eve Dallas investigates the murder of a woman found in the doorway of two gallery owners' home.",
+        "price": 37.39,
+        "publisher": "St. Martin's",
+        "rank": 3,
+        "rank_last_week": 5,
+        "title": "FRAMED IN DEATH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250370822"
+          }
+        ]
+      },
+      {
+        "author": "Mick Herron",
+        "description": "The ninth book in the Slough House series. Lessons from old spies may come to bear as the ugly side of state security is threatened with exposure.",
+        "price": 33.57,
+        "publisher": "Soho Crime",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "CLOWN TOWN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781641297264"
+          }
+        ]
+      },
+      {
+        "author": "J.R. Ward",
+        "description": "The 23rd book in the Black Dagger Brotherhood series. Devlin\u2019s secret may sour Lyric\u2019s new zest for life.",
+        "price": 34.41,
+        "publisher": "Gallery",
+        "rank": 5,
+        "rank_last_week": 0,
+        "title": "LOVER FORBIDDEN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982179960"
+          }
+        ]
+      },
+      {
+        "author": "Patrick Ryan",
+        "description": "Consequences created by a secret forged between members of two families in a small Ohio town affect a new generation.",
+        "price": 14.17,
+        "publisher": "Random House",
+        "rank": 6,
+        "rank_last_week": 4,
+        "title": "BUCKEYE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593595039"
+          }
+        ]
+      },
+      {
+        "author": "Jack Du Brul",
+        "description": "The 15th book in the Isaac Bell series. During the Great War, evil forces want to take the fight to the streets of the United States.",
+        "price": 34.98,
+        "publisher": "Putnam",
+        "rank": 7,
+        "rank_last_week": 0,
+        "title": "CLIVE CUSSLER: THE IRON STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593853566"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 30.81,
+        "publisher": "Ballantine",
+        "rank": 8,
+        "rank_last_week": 8,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 21.85,
+        "publisher": "Atria",
+        "rank": 9,
+        "rank_last_week": 12,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Ross",
+        "description": "In a novel written for adults that is set in the world of \u201cDivine Rivals,\u201d a goddess named Matilda is faced with making a great sacrifice.",
+        "price": 41.38,
+        "publisher": "Saturday",
+        "rank": 10,
+        "rank_last_week": 3,
+        "title": "WILD REVERENCE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250373359"
+          }
+        ]
+      },
+      {
+        "author": "James Patterson and Duane Swierczynski",
+        "description": "Five members of a billionaire\u2019s family are simultaneously kidnapped.",
+        "price": 42.55,
+        "publisher": "Little, Brown",
+        "rank": 11,
+        "rank_last_week": 6,
+        "title": "BILLION-DOLLAR RANSOM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316570039"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Harrison",
+        "description": "After their mother\u2019s death, Clio and her sisters inherit a house they were told was occupied by a demon.",
+        "price": 43.65,
+        "publisher": "Berkley",
+        "rank": 12,
+        "rank_last_week": 0,
+        "title": "PLAY NICE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593642573"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 41.18,
+        "publisher": "Simon & Schuster",
+        "rank": 13,
+        "rank_last_week": 15,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Callie Hart",
+        "description": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
+        "price": 34.43,
+        "publisher": "Forever",
+        "rank": 14,
+        "rank_last_week": 10,
+        "title": "QUICKSILVER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538774205"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 29.37,
+        "publisher": "Red Tower",
+        "rank": 15,
+        "rank_last_week": 14,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-09-14",
+    "published_date": "2025-09-21",
+    "next_published_date": "2025-09-28",
+    "bestsellers_date": "2025-09-06",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/1f6c5d60-f53c-5b84-a03b-e88b4038a50b",
+    "books": [
+      {
+        "author": "R.F. Kuang",
+        "description": "A pair of rival graduate students descend into the underworld to save their late professor and secure his recommendation.",
+        "price": 42.59,
+        "publisher": "Harper Voyager",
+        "rank": 1,
+        "rank_last_week": 1,
+        "title": "KATABASIS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063021471"
+          }
+        ]
+      },
+      {
+        "author": "Robert Galbraith",
+        "description": "The eighth book in the Cormoran Strike series. A dismembered corpse found in a silver shop sets off an investigation.",
+        "price": 14.21,
+        "publisher": "Mulholland",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "THE HALLMARKED MAN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316586009"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Ross",
+        "description": "In a novel written for adults that is set in the world of \u201cDivine Rivals,\u201d a goddess named Matilda is faced with making a great sacrifice.",
+        "price": 38.72,
+        "publisher": "Saturday",
+        "rank": 3,
+        "rank_last_week": 0,
+        "title": "WILD REVERENCE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250373359"
+          }
+        ]
+      },
+      {
+        "author": "Patrick Ryan",
+        "description": "Consequences created by a secret forged between members of two families in a small Ohio town affect a new generation.",
+        "price": 28.33,
+        "publisher": "Random House",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "BUCKEYE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593595039"
+          }
+        ]
+      },
+      {
+        "author": "J.D. Robb",
+        "description": "The 61st book of the In Death series. Eve Dallas investigates the murder of a woman found in the doorway of two gallery owners' home.",
+        "price": 41.99,
+        "publisher": "St. Martin's",
+        "rank": 5,
+        "rank_last_week": 0,
+        "title": "FRAMED IN DEATH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250370822"
+          }
+        ]
+      },
+      {
+        "author": "James Patterson and Duane Swierczynski",
+        "description": "Five members of a billionaire\u2019s family are simultaneously kidnapped.",
+        "price": 33.76,
+        "publisher": "Little, Brown",
+        "rank": 6,
+        "rank_last_week": 0,
+        "title": "BILLION-DOLLAR RANSOM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316570039"
+          }
+        ]
+      },
+      {
+        "author": "William Kent Krueger",
+        "description": "The 21st book in the Cork O'Connor mystery series. Cork runs into trouble as he reinvestigates a decades-old closed case.",
+        "price": 47.84,
+        "publisher": "Atria",
+        "rank": 7,
+        "rank_last_week": 0,
+        "title": "APOSTLE'S COVE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982179304"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 35.72,
+        "publisher": "Ballantine",
+        "rank": 8,
+        "rank_last_week": 4,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Trey Gowdy with Christopher Greyson",
+        "description": "After a tragedy strikes his family, an assistant district attorney investigates the murder of a young woman.",
+        "price": 30.01,
+        "publisher": "Fox News",
+        "rank": 9,
+        "rank_last_week": 2,
+        "title": "THE COLOR OF DEATH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063451919"
+          }
+        ]
+      },
+      {
+        "author": "Callie Hart",
+        "description": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
+        "price": 41.24,
+        "publisher": "Forever",
+        "rank": 10,
+        "rank_last_week": 3,
+        "title": "QUICKSILVER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538774205"
+          }
+        ]
+      },
+      {
+        "author": "M.P. Woodward",
+        "description": "The 14th book in the Jack Ryan Jr. series. A terror group returns with a new leader.",
+        "price": 37.34,
+        "publisher": "Putnam",
+        "rank": 11,
+        "rank_last_week": 0,
+        "title": "TOM CLANCY: TERMINAL VELOCITY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593718032"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 20.33,
+        "publisher": "Atria",
+        "rank": 12,
+        "rank_last_week": 5,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Laurie Gilmore",
+        "description": "Jeanie takes over her aunt\u2019s caf\u00e9 in Dream Harbor and encounters a local farmer.",
+        "price": 44.31,
+        "publisher": "HarperCollins",
+        "rank": 13,
+        "rank_last_week": 8,
+        "title": "THE PUMPKIN SPICE CAF\u00c9",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780008759827"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 28.33,
+        "publisher": "Red Tower",
+        "rank": 14,
+        "rank_last_week": 7,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 21.81,
+        "publisher": "Simon & Schuster",
+        "rank": 15,
+        "rank_last_week": 6,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-09-07",
+    "published_date": "2025-09-14",
+    "next_published_date": "2025-09-21",
+    "bestsellers_date": "2025-08-30",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/7af4eb50-40b7-575b-9699-30fe1ca05568",
+    "books": [
+      {
+        "author": "R.F. Kuang",
+        "description": "A pair of rival graduate students descend into the underworld to save their late professor and secure his recommendation.",
+        "price": 46.04,
+        "publisher": "Harper Voyager",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "KATABASIS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063021471"
+          }
+        ]
+      },
+      {
+        "author": "Trey Gowdy with Christopher Greyson",
+        "description": "After a tragedy strikes his family, an assistant district attorney investigates the murder of a young woman.",
+        "price": 39.96,
+        "publisher": "Fox News",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "THE COLOR OF DEATH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063451919"
+          }
+        ]
+      },
+      {
+        "author": "Callie Hart",
+        "description": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
+        "price": 47.19,
+        "publisher": "Forever",
+        "rank": 3,
+        "rank_last_week": 1,
+        "title": "QUICKSILVER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538774205"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 29.72,
+        "publisher": "Ballantine",
+        "rank": 4,
+        "rank_last_week": 5,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 46.2,
+        "publisher": "Atria",
+        "rank": 5,
+        "rank_last_week": 6,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 45.41,
+        "publisher": "Simon & Schuster",
+        "rank": 6,
+        "rank_last_week": 10,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 20.39,
+        "publisher": "Red Tower",
+        "rank": 7,
+        "rank_last_week": 8,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Laurie Gilmore",
+        "description": "Jeanie takes over her aunt\u2019s caf\u00e9 in Dream Harbor and encounters a local farmer.",
+        "price": 42.59,
+        "publisher": "HarperCollins",
+        "rank": 8,
+        "rank_last_week": 11,
+        "title": "THE PUMPKIN SPICE CAF\u00c9",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780008759827"
+          }
+        ]
+      },
+      {
+        "author": "Briar Boleyn",
+        "description": "A dragon rider named Medra Pendragon is captured by vampires and placed inside the dangerous Bloodwing Academy.",
+        "price": 21.75,
+        "publisher": "MIRA",
+        "rank": 9,
+        "rank_last_week": 2,
+        "title": "ON WINGS OF BLOOD",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780778306269"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 16.29,
+        "publisher": "Scribner",
+        "rank": 10,
+        "rank_last_week": 0,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 34.96,
+        "publisher": "Berkley",
+        "rank": 11,
+        "rank_last_week": 0,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Stacy Willingham",
+        "description": "An investigative journalist returns to South Carolina, where she comes across a diary that appears to have details related to unsolved crimes.",
+        "price": 31.77,
+        "publisher": "Minotaur",
+        "rank": 12,
+        "rank_last_week": 0,
+        "title": "FORGET ME NOT",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250887979"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 43.15,
+        "publisher": "Holt",
+        "rank": 13,
+        "rank_last_week": 12,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Matt Dinniman",
+        "description": "A Coast Guard vet named Carl and his ex-girlfriend\u2019s cat, Princess Donut, are trapped in a fantasy dungeon.",
+        "price": 18.82,
+        "publisher": "Ace",
+        "rank": 14,
+        "rank_last_week": 0,
+        "title": "DUNGEON CRAWLER CARL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593820247"
+          }
+        ]
+      },
+      {
+        "author": "Percival Everett",
+        "description": "A reimagining of \u201cAdventures of Huckleberry Finn\u201d shines a different light on Mark Twain's classic, revealing new facets of the character of Jim.",
+        "price": 41.38,
+        "publisher": "Doubleday",
+        "rank": 15,
+        "rank_last_week": 0,
+        "title": "JAMES",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780385550369"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-08-31",
+    "published_date": "2025-09-07",
+    "next_published_date": "2025-09-14",
+    "bestsellers_date": "2025-08-23",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/1f28437b-7447-5ac1-8805-44898582c100",
+    "books": [
+      {
+        "author": "Callie Hart",
+        "description": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
+        "price": 27.5,
+        "publisher": "Forever",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "QUICKSILVER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538774205"
+          }
+        ]
+      },
+      {
+        "author": "Briar Boleyn",
+        "description": "A dragon rider named Medra Pendragon is captured by vampires and placed inside the dangerous Bloodwing Academy.",
+        "price": 35.93,
+        "publisher": "MIRA",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "ON WINGS OF BLOOD",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780778306269"
+          }
+        ]
+      },
+      {
+        "author": "Christopher Golden and Brian Keene",
+        "description": "A short story anthology based on Stephen King\u2019s 1978 novel \u201cThe Stand.\u201d",
+        "price": 47.33,
+        "publisher": "Gallery",
+        "rank": 3,
+        "rank_last_week": 0,
+        "title": "THE END OF THE WORLD AS WE KNOW IT",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668057551"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "Opposites Poppy and Alex meet to vacation together one more time in hopes of saving their relationship.",
+        "price": 34.94,
+        "publisher": "Berkley",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "PEOPLE WE MEET ON VACATION",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593956229"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 35.89,
+        "publisher": "Ballantine",
+        "rank": 5,
+        "rank_last_week": 3,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 18.93,
+        "publisher": "Atria",
+        "rank": 6,
+        "rank_last_week": 4,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "K.X. Song",
+        "description": "The second book in the Dragon Spirit duology. The sea dragon Qinglong comes to collect what he thinks he is owed by the woman warrior Hai Meilin.",
+        "price": 27.52,
+        "publisher": "Ace",
+        "rank": 7,
+        "rank_last_week": 0,
+        "title": "THE DRAGON WAKES WITH THUNDER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593641552"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 36.86,
+        "publisher": "Red Tower",
+        "rank": 8,
+        "rank_last_week": 5,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "T. Kingfisher",
+        "description": "In this reimagining of \u201cSnow White,\u201d a healer is summoned by a king to use her unconventional methods to save his daughter.",
+        "price": 32.19,
+        "publisher": "Tor",
+        "rank": 9,
+        "rank_last_week": 0,
+        "title": "HEMLOCK & SILVER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250342034"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 39.94,
+        "publisher": "Simon & Schuster",
+        "rank": 10,
+        "rank_last_week": 11,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Laurie Gilmore",
+        "description": "Jeanie takes over her aunt\u2019s caf\u00e9 in Dream Harbor and encounters a local farmer.",
+        "price": 23.6,
+        "publisher": "HarperCollins",
+        "rank": 11,
+        "rank_last_week": 8,
+        "title": "THE PUMPKIN SPICE CAF\u00c9",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780008759827"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 21.89,
+        "publisher": "Holt",
+        "rank": 12,
+        "rank_last_week": 12,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "V.E. Schwab",
+        "description": "Stories set in Santo Domingo de la Calzada in 1532, London in 1827 and Boston in 2019 explore hunger, love and rage.",
+        "price": 39.55,
+        "publisher": "Tor",
+        "rank": 13,
+        "rank_last_week": 0,
+        "title": "BURY OUR BONES IN THE MIDNIGHT SOIL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250320520"
+          }
+        ]
+      },
+      {
+        "author": "Danielle Steel",
+        "description": "As pressures mount, Eugenia Ward, a fashion designer and mother of five adult children, meets a successful real estate developer.",
+        "price": 38.29,
+        "publisher": "Delacorte",
+        "rank": 14,
+        "rank_last_week": 1,
+        "title": "FOR RICHER FOR POORER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593498798"
+          }
+        ]
+      },
+      {
+        "author": "Holly Jackson",
+        "description": "With only a week left to live after a violent attack on Halloween, Jet Mason is determined to solve her own murder.",
+        "price": 28.66,
+        "publisher": "Bantam",
+        "rank": 15,
+        "rank_last_week": 6,
+        "title": "NOT QUITE DEAD YET",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593977057"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-08-24",
+    "published_date": "2025-08-31",
+    "next_published_date": "2025-09-07",
+    "bestsellers_date": "2025-08-16",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/9d8d0e9b-2565-555b-b57f-3440d9c0613c",
+    "books": [
+      {
+        "author": "Danielle Steel",
+        "description": "As pressures mount, Eugenia Ward, a fashion designer and mother of five adult children, meets a successful real estate developer.",
+        "price": 31.6,
+        "publisher": "Delacorte",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "FOR RICHER FOR POORER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593498798"
+          }
+        ]
+      },
+      {
+        "author": "Karin Slaughter",
+        "description": "Officer Emmy Clifton investigates the disappearance of two teenage girls from a small town called North Falls.",
+        "price": 13.61,
+        "publisher": "Morrow",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "WE ARE ALL GUILTY HERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063336773"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 32.15,
+        "publisher": "Ballantine",
+        "rank": 3,
+        "rank_last_week": 3,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 27.56,
+        "publisher": "Atria",
+        "rank": 4,
+        "rank_last_week": 6,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 21.51,
+        "publisher": "Red Tower",
+        "rank": 5,
+        "rank_last_week": 5,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Holly Jackson",
+        "description": "With only a week left to live after a violent attack on Halloween, Jet Mason is determined to solve her own murder.",
+        "price": 23.94,
+        "publisher": "Bantam",
+        "rank": 6,
+        "rank_last_week": 4,
+        "title": "NOT QUITE DEAD YET",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593977057"
+          }
+        ]
+      },
+      {
+        "author": "Carissa Broadbent",
+        "description": "The fourth book in the Crowns of Nyaxia series and second book of the Shadowborn Duet.",
+        "price": 16.68,
+        "publisher": "Bramble",
+        "rank": 7,
+        "rank_last_week": 1,
+        "title": "THE FALLEN & THE KISS OF DUSK",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250367815"
+          }
+        ]
+      },
+      {
+        "author": "Laurie Gilmore",
+        "description": "Jeanie takes over her aunt\u2019s caf\u00e9 in Dream Harbor and encounters a local farmer.",
+        "price": 17.33,
+        "publisher": "HarperCollins",
+        "rank": 8,
+        "rank_last_week": 0,
+        "title": "THE PUMPKIN SPICE CAF\u00c9",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780008759827"
+          }
+        ]
+      },
+      {
+        "author": "Emily McIntire",
+        "description": "The second book in the Never After series. Lady Sara Beatreaux develops an attraction for one of the men she intended to kill.",
+        "price": 19.41,
+        "publisher": "Bloom",
+        "rank": 9,
+        "rank_last_week": 2,
+        "title": "SCARRED",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781464244650"
+          }
+        ]
+      },
+      {
+        "author": "Lisa Gardner",
+        "description": "The fourth book in the Frankie Elkin series. The missing persons expert Elkin goes to Tucson in search of a missing Afghan refugee.",
+        "price": 37.71,
+        "publisher": "Grand Central",
+        "rank": 10,
+        "rank_last_week": 0,
+        "title": "KISS HER GOODBYE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538765104"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 14.15,
+        "publisher": "Simon & Schuster",
+        "rank": 11,
+        "rank_last_week": 7,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 23.18,
+        "publisher": "Holt",
+        "rank": 12,
+        "rank_last_week": 9,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "James Patterson and Mike Lupica",
+        "description": "The third book in the Jane Smith thriller series. Taking on a celebrity client proves dangerous.",
+        "price": 32.65,
+        "publisher": "Little, Brown",
+        "rank": 13,
+        "rank_last_week": 10,
+        "title": "THE HAMPTONS LAWYER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316569934"
+          }
+        ]
+      },
+      {
+        "author": "Matt Dinniman",
+        "description": "A Coast Guard vet named Carl and his ex-girlfriend\u2019s cat, Princess Donut, are trapped in a fantasy dungeon.",
+        "price": 44.87,
+        "publisher": "Ace",
+        "rank": 14,
+        "rank_last_week": 15,
+        "title": "DUNGEON CRAWLER CARL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593820247"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 23.8,
+        "publisher": "Scribner",
+        "rank": 15,
+        "rank_last_week": 13,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-08-17",
+    "published_date": "2025-08-24",
+    "next_published_date": "2025-08-31",
+    "bestsellers_date": "2025-08-09",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/57ad91ee-777c-5e04-b366-07b0eb510210",
+    "books": [
+      {
+        "author": "Carissa Broadbent",
+        "description": "The fourth book in the Crowns of Nyaxia series and second book of the Shadowborn Duet.",
+        "price": 26.85,
+        "publisher": "Bramble",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "THE FALLEN & THE KISS OF DUSK",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250367815"
+          }
+        ]
+      },
+      {
+        "author": "Emily McIntire",
+        "description": "The second book in the Never After series. Lady Sara Beatreaux develops an attraction for one of the men she intended to kill.",
+        "price": 22.19,
+        "publisher": "Bloom",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "SCARRED",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781464244650"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 15.86,
+        "publisher": "Ballantine",
+        "rank": 3,
+        "rank_last_week": 1,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Holly Jackson",
+        "description": "With only a week left to live after a violent attack on Halloween, Jet Mason is determined to solve her own murder.",
+        "price": 33.82,
+        "publisher": "Bantam",
+        "rank": 4,
+        "rank_last_week": 2,
+        "title": "NOT QUITE DEAD YET",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593977057"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 47.43,
+        "publisher": "Red Tower",
+        "rank": 5,
+        "rank_last_week": 7,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 28.57,
+        "publisher": "Atria",
+        "rank": 6,
+        "rank_last_week": 6,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 26.35,
+        "publisher": "Simon & Schuster",
+        "rank": 7,
+        "rank_last_week": 12,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Daniel Silva",
+        "description": "The 25th book in the Gabriel Allon series. The art world, the mob and the Vatican intersect when a Leonardo da Vinci painting goes missing.",
+        "price": 21.34,
+        "publisher": "Harper",
+        "rank": 8,
+        "rank_last_week": 13,
+        "title": "AN INSIDE JOB",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063384217"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 21.84,
+        "publisher": "Holt",
+        "rank": 9,
+        "rank_last_week": 11,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "James Patterson and Mike Lupica",
+        "description": "The third book in the Jane Smith thriller series. Taking on a celebrity client proves dangerous.",
+        "price": 30.39,
+        "publisher": "Little, Brown",
+        "rank": 10,
+        "rank_last_week": 9,
+        "title": "THE HAMPTONS LAWYER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316569934"
+          }
+        ]
+      },
+      {
+        "author": "Percival Everett",
+        "description": "A reimagining of \u201cAdventures of Huckleberry Finn\u201d shines a different light on Mark Twain's classic, revealing new facets of the character of Jim.",
+        "price": 40.55,
+        "publisher": "Doubleday",
+        "rank": 11,
+        "rank_last_week": 0,
+        "title": "JAMES",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780385550369"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 35.76,
+        "publisher": "Berkley",
+        "rank": 12,
+        "rank_last_week": 15,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 36.46,
+        "publisher": "Scribner",
+        "rank": 13,
+        "rank_last_week": 8,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Sarah Beth Durst",
+        "description": "In this novel set in the world of \u201cThe Spellshop,\u201d Terlu Perna must figure out a sorcerer\u2019s secrets to save an island containing magical greenhouses.",
+        "price": 28.22,
+        "publisher": "Bramble",
+        "rank": 14,
+        "rank_last_week": 14,
+        "title": "THE ENCHANTED GREENHOUSE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250333988"
+          }
+        ]
+      },
+      {
+        "author": "Matt Dinniman",
+        "description": "A Coast Guard vet named Carl and his ex-girlfriend\u2019s cat, Princess Donut, are trapped in a fantasy dungeon.",
+        "price": 28.68,
+        "publisher": "Ace",
+        "rank": 15,
+        "rank_last_week": 0,
+        "title": "DUNGEON CRAWLER CARL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593820247"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-08-10",
+    "published_date": "2025-08-17",
+    "next_published_date": "2025-08-24",
+    "bestsellers_date": "2025-08-02",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/ccbdbc03-a66c-5b52-b402-09d241ee78bc",
+    "books": [
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 32.82,
+        "publisher": "Ballantine",
+        "rank": 1,
+        "rank_last_week": 3,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Holly Jackson",
+        "description": "With only a week left to live after a violent attack on Halloween, Jet Mason is determined to solve her own murder.",
+        "price": 41.22,
+        "publisher": "Bantam",
+        "rank": 2,
+        "rank_last_week": 1,
+        "title": "NOT QUITE DEAD YET",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593977057"
+          }
+        ]
+      },
+      {
+        "author": "Shari Lapena",
+        "description": "Suspicions arise when Bryden seems to have disappeared from her luxury condo building without any of her belongings.",
+        "price": 44.07,
+        "publisher": "Pamela Dorman",
+        "rank": 3,
+        "rank_last_week": 0,
+        "title": "SHE DIDN'T SEE IT COMING",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593832448"
+          }
+        ]
+      },
+      {
+        "author": "Elle Kennedy",
+        "description": "Hannah Wells agrees to tutor the captain of the hockey team whose grades are tanking if he agrees to go on a pretend date with her.",
+        "price": 27.27,
+        "publisher": "Bloom",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "THE DEAL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781464241765"
+          }
+        ]
+      },
+      {
+        "author": "Megan Miranda",
+        "description": "When her daughter gets a scholarship to the college where she experienced tragedy, Beckett Bowery suspects dangers will return.",
+        "price": 41.69,
+        "publisher": "Marysue Rucci",
+        "rank": 5,
+        "rank_last_week": 0,
+        "title": "YOU BELONG HERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668080979"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 44.28,
+        "publisher": "Atria",
+        "rank": 6,
+        "rank_last_week": 10,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 23.48,
+        "publisher": "Red Tower",
+        "rank": 7,
+        "rank_last_week": 7,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 37.77,
+        "publisher": "Scribner",
+        "rank": 8,
+        "rank_last_week": 8,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "James Patterson and Mike Lupica",
+        "description": "The third book in the Jane Smith thriller series. Taking on a celebrity client proves dangerous.",
+        "price": 40.63,
+        "publisher": "Little, Brown",
+        "rank": 9,
+        "rank_last_week": 2,
+        "title": "THE HAMPTONS LAWYER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316569934"
+          }
+        ]
+      },
+      {
+        "author": "Olivia Rose Darling",
+        "description": "In this sequel to \u201cFear the Flames,\u201d Elowen and Cayden face violent attacks, shifting alliances and cutthroat diplomacy.",
+        "price": 22.64,
+        "publisher": "Delacorte",
+        "rank": 10,
+        "rank_last_week": 0,
+        "title": "WRATH OF THE DRAGONS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593873922"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 13.62,
+        "publisher": "Holt",
+        "rank": 11,
+        "rank_last_week": 9,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 35.55,
+        "publisher": "Simon & Schuster",
+        "rank": 12,
+        "rank_last_week": 11,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Daniel Silva",
+        "description": "The 25th book in the Gabriel Allon series. The art world, the mob and the Vatican intersect when a Leonardo da Vinci painting goes missing.",
+        "price": 44.07,
+        "publisher": "Harper",
+        "rank": 13,
+        "rank_last_week": 6,
+        "title": "AN INSIDE JOB",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063384217"
+          }
+        ]
+      },
+      {
+        "author": "Sarah Beth Durst",
+        "description": "In this novel set in the world of \u201cThe Spellshop,\u201d Terlu Perna must figure out a sorcerer\u2019s secrets to save an island containing magical greenhouses.",
+        "price": 27.47,
+        "publisher": "Bramble",
+        "rank": 14,
+        "rank_last_week": 4,
+        "title": "THE ENCHANTED GREENHOUSE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250333988"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 18.39,
+        "publisher": "Berkley",
+        "rank": 15,
+        "rank_last_week": 12,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-08-03",
+    "published_date": "2025-08-10",
+    "next_published_date": "2025-08-17",
+    "bestsellers_date": "2025-07-26",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/53157221-8600-5896-b9a5-6f19d60c1f7f",
+    "books": [
+      {
+        "author": "Holly Jackson",
+        "description": "With only a week left to live after a violent attack on Halloween, Jet Mason is determined to solve her own murder.",
+        "price": 41.14,
+        "publisher": "Bantam",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "NOT QUITE DEAD YET",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593977057"
+          }
+        ]
+      },
+      {
+        "author": "James Patterson and Mike Lupica",
+        "description": "The third book in the Jane Smith thriller series. Taking on a celebrity client proves dangerous.",
+        "price": 44.6,
+        "publisher": "Little, Brown",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "THE HAMPTONS LAWYER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316569934"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 38.65,
+        "publisher": "Ballantine",
+        "rank": 3,
+        "rank_last_week": 4,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Sarah Beth Durst",
+        "description": "In this novel set in the world of \u201cThe Spellshop,\u201d Terlu Perna must figure out a sorcerer\u2019s secrets to save an island containing magical greenhouses.",
+        "price": 46.53,
+        "publisher": "Bramble",
+        "rank": 4,
+        "rank_last_week": 2,
+        "title": "THE ENCHANTED GREENHOUSE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250333988"
+          }
+        ]
+      },
+      {
+        "author": "Elise Kova",
+        "description": "To get out of prison, Clara Graysword makes a deal with the headmaster of the Arcana Academy to help him steal a tarot card from the king.",
+        "price": 42.08,
+        "publisher": "Del Rey",
+        "rank": 5,
+        "rank_last_week": 0,
+        "title": "ARCANA ACADEMY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593726341"
+          }
+        ]
+      },
+      {
+        "author": "Daniel Silva",
+        "description": "The 25th book in the Gabriel Allon series. The art world, the mob and the Vatican intersect when a Leonardo da Vinci painting goes missing.",
+        "price": 46.17,
+        "publisher": "Harper",
+        "rank": 6,
+        "rank_last_week": 1,
+        "title": "AN INSIDE JOB",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063384217"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 44.21,
+        "publisher": "Red Tower",
+        "rank": 7,
+        "rank_last_week": 9,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 15.56,
+        "publisher": "Scribner",
+        "rank": 8,
+        "rank_last_week": 7,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 41.14,
+        "publisher": "Holt",
+        "rank": 9,
+        "rank_last_week": 6,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 43.24,
+        "publisher": "Atria",
+        "rank": 10,
+        "rank_last_week": 11,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 14.73,
+        "publisher": "Simon & Schuster",
+        "rank": 11,
+        "rank_last_week": 12,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 25.83,
+        "publisher": "Berkley",
+        "rank": 12,
+        "rank_last_week": 14,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Julie Soto",
+        "description": "After the dark forces win the war, Evermore's princess, Briony Rosewood, is auctioned off to a member of a family known for its viciousness.",
+        "price": 17.18,
+        "publisher": "Forever",
+        "rank": 13,
+        "rank_last_week": 5,
+        "title": "ROSE IN CHAINS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538771228"
+          }
+        ]
+      },
+      {
+        "author": "Ruth Ware",
+        "description": "The second book in the Lo Blacklock series. Blacklock attends the opening of a luxury Swiss hotel and gets swept up in a dangerous pursuit across Europe.",
+        "price": 26.26,
+        "publisher": "Gallery/Scout",
+        "rank": 14,
+        "rank_last_week": 10,
+        "title": "THE WOMAN IN SUITE 11",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668025628"
+          }
+        ]
+      },
+      {
+        "author": "Percival Everett",
+        "description": "A reimagining of \u201cAdventures of Huckleberry Finn\u201d shines a different light on Mark Twain's classic, revealing new facets of the character of Jim.",
+        "price": 34.36,
+        "publisher": "Doubleday",
+        "rank": 15,
+        "rank_last_week": 0,
+        "title": "JAMES",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780385550369"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-07-27",
+    "published_date": "2025-08-03",
+    "next_published_date": "2025-08-10",
+    "bestsellers_date": "2025-07-19",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/2aedd3d7-2aac-5db8-b5db-a293e9c7a128",
+    "books": [
+      {
+        "author": "Daniel Silva",
+        "description": "The 25th book in the Gabriel Allon series. The art world, the mob and the Vatican intersect when a Leonardo da Vinci painting goes missing.",
+        "price": 37.35,
+        "publisher": "Harper",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "AN INSIDE JOB",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063384217"
+          }
+        ]
+      },
+      {
+        "author": "Sarah Beth Durst",
+        "description": "In this novel set in the world of \u201cThe Spellshop,\u201d Terlu Perna must figure out a sorcerer\u2019s secrets to save an island containing magical greenhouses.",
+        "price": 23.74,
+        "publisher": "Bramble",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "THE ENCHANTED GREENHOUSE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250333988"
+          }
+        ]
+      },
+      {
+        "author": "Mai Corland",
+        "description": "The third book in the Broken Blades series. Allegiances are upended as the Blades face new threats.",
+        "price": 33.01,
+        "publisher": "Red Tower",
+        "rank": 3,
+        "rank_last_week": 0,
+        "title": "THREE SHATTERED SOULS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649379153"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 21.23,
+        "publisher": "Ballantine",
+        "rank": 4,
+        "rank_last_week": 3,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Julie Soto",
+        "description": "After the dark forces win the war, Evermore's princess, Briony Rosewood, is auctioned off to a member of a family known for its viciousness.",
+        "price": 30.74,
+        "publisher": "Forever",
+        "rank": 5,
+        "rank_last_week": 1,
+        "title": "ROSE IN CHAINS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538771228"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 46.89,
+        "publisher": "Holt",
+        "rank": 6,
+        "rank_last_week": 5,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 31.34,
+        "publisher": "Scribner",
+        "rank": 7,
+        "rank_last_week": 9,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Jeneva Rose",
+        "description": "After a breakup and the loss of her job, Alexis wakes up in her college town in the year 2002 and comes across her 18-year-old self.",
+        "price": 22.63,
+        "publisher": "MIRA",
+        "rank": 8,
+        "rank_last_week": 0,
+        "title": "THE GIRL I WAS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780778387480"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 45.0,
+        "publisher": "Red Tower",
+        "rank": 9,
+        "rank_last_week": 7,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Ruth Ware",
+        "description": "The second book in the Lo Blacklock series. Blacklock attends the opening of a luxury Swiss hotel and gets swept up in a dangerous pursuit across Europe.",
+        "price": 43.1,
+        "publisher": "Gallery/Scout",
+        "rank": 10,
+        "rank_last_week": 4,
+        "title": "THE WOMAN IN SUITE 11",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668025628"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 27.08,
+        "publisher": "Atria",
+        "rank": 11,
+        "rank_last_week": 10,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 39.02,
+        "publisher": "Simon & Schuster",
+        "rank": 12,
+        "rank_last_week": 11,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Lisa Scottoline",
+        "description": "Julia Pritzker encounters strange and deadly things when she goes to claim the Tuscan villa and vineyard she inherited from a stranger.",
+        "price": 15.54,
+        "publisher": "Grand Central",
+        "rank": 13,
+        "rank_last_week": 0,
+        "title": "THE UNRAVELING OF JULIA",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538769997"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 18.93,
+        "publisher": "Berkley",
+        "rank": 14,
+        "rank_last_week": 8,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Brigitte Knightley",
+        "description": "Aurienne Fairhrim accepts an offer to heal a member of an enemy faction and an attraction develops.",
+        "price": 14.16,
+        "publisher": "Ace",
+        "rank": 15,
+        "rank_last_week": 2,
+        "title": "THE IRRESISTIBLE URGE TO FALL FOR YOUR ENEMY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593819456"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-07-20",
+    "published_date": "2025-07-27",
+    "next_published_date": "2025-08-03",
+    "bestsellers_date": "2025-07-12",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/774f797b-81ac-5136-86a8-c35dfca77dc8",
+    "books": [
+      {
+        "author": "Julie Soto",
+        "description": "After the dark forces win the war, Evermore's princess, Briony Rosewood, is auctioned off to a member of a family known for its viciousness.",
+        "price": 14.46,
+        "publisher": "Forever",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "ROSE IN CHAINS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538771228"
+          }
+        ]
+      },
+      {
+        "author": "Brigitte Knightley",
+        "description": "Aurienne Fairhrim accepts an offer to heal a member of an enemy faction and an attraction develops.",
+        "price": 17.27,
+        "publisher": "Ace",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "THE IRRESISTIBLE URGE TO FALL FOR YOUR ENEMY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593819456"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 29.09,
+        "publisher": "Ballantine",
+        "rank": 3,
+        "rank_last_week": 1,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Ruth Ware",
+        "description": "The second book in the Lo Blacklock series. Blacklock attends the opening of a luxury Swiss hotel and gets swept up in a dangerous pursuit across Europe.",
+        "price": 26.09,
+        "publisher": "Gallery/Scout",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "THE WOMAN IN SUITE 11",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668025628"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 27.8,
+        "publisher": "Holt",
+        "rank": 5,
+        "rank_last_week": 14,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Adriana Trigiani",
+        "description": "After a divorce and a loss in the family, Jess Capodimonte Baratta goes to Italy in search of love and a creative life.",
+        "price": 46.87,
+        "publisher": "Dutton",
+        "rank": 6,
+        "rank_last_week": 0,
+        "title": "THE VIEW FROM LAKE COMO",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593183359"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 46.04,
+        "publisher": "Red Tower",
+        "rank": 7,
+        "rank_last_week": 9,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 32.77,
+        "publisher": "Berkley",
+        "rank": 8,
+        "rank_last_week": 7,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 30.87,
+        "publisher": "Scribner",
+        "rank": 9,
+        "rank_last_week": 3,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 42.74,
+        "publisher": "Atria",
+        "rank": 10,
+        "rank_last_week": 8,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 26.66,
+        "publisher": "Simon & Schuster",
+        "rank": 11,
+        "rank_last_week": 13,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Lisa Jewell",
+        "description": "A man with dark secrets in his past may cause trouble for three women who did not heed the warning about him.",
+        "price": 34.07,
+        "publisher": "Atria",
+        "rank": 12,
+        "rank_last_week": 10,
+        "title": "DON'T LET HIM IN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668033876"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Gillig",
+        "description": "Sybil Delling, who is gifted with the power of foresight, forms an alliance with a heretical knight when her sister Diviners disappear.",
+        "price": 16.96,
+        "publisher": "Orbit",
+        "rank": 13,
+        "rank_last_week": 12,
+        "title": "THE KNIGHT AND THE MOTH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316582704"
+          }
+        ]
+      },
+      {
+        "author": "Matt Dinniman",
+        "description": "A Coast Guard vet named Carl and his ex-girlfriend\u2019s cat, Princess Donut, are trapped in a fantasy dungeon.",
+        "price": 21.83,
+        "publisher": "Ace",
+        "rank": 14,
+        "rank_last_week": 0,
+        "title": "DUNGEON CRAWLER CARL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593820247"
+          }
+        ]
+      },
+      {
+        "author": "V.E. Schwab",
+        "description": "Stories set in Santo Domingo de la Calzada in 1532, London in 1827 and Boston in 2019 explore hunger, love and rage.",
+        "price": 44.1,
+        "publisher": "Tor",
+        "rank": 15,
+        "rank_last_week": 6,
+        "title": "BURY OUR BONES IN THE MIDNIGHT SOIL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250320520"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-07-13",
+    "published_date": "2025-07-20",
+    "next_published_date": "2025-07-27",
+    "bestsellers_date": "2025-07-05",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/7c7d88fb-0dd9-53d1-a1b5-cc1b6a4e43c1",
+    "books": [
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 40.39,
+        "publisher": "Ballantine",
+        "rank": 1,
+        "rank_last_week": 2,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Brad Thor",
+        "description": "The 24th book in the Scot Harvath series. Harvath goes after a cabal of shadowy elites.",
+        "price": 30.23,
+        "publisher": "Atria/Emily Bestler",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "EDGE OF HONOR",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982182274"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 21.44,
+        "publisher": "Scribner",
+        "rank": 3,
+        "rank_last_week": 4,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Thea Guanzon",
+        "description": "The romance developing between the daughter of a merchant and a half-orc may change the course of their lives.",
+        "price": 43.08,
+        "publisher": "Random House Worlds",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "TUSK LOVE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593874264"
+          }
+        ]
+      },
+      {
+        "author": "Stacey McEwan",
+        "description": "As war looms, Nina Harrow must make a fate-altering choice between a Craftsman and an Artisan.",
+        "price": 20.85,
+        "publisher": "Saga",
+        "rank": 5,
+        "rank_last_week": 0,
+        "title": "A FORBIDDEN ALCHEMY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668076187"
+          }
+        ]
+      },
+      {
+        "author": "V.E. Schwab",
+        "description": "Stories set in Santo Domingo de la Calzada in 1532, London in 1827 and Boston in 2019 explore hunger, love and rage.",
+        "price": 36.58,
+        "publisher": "Tor",
+        "rank": 6,
+        "rank_last_week": 5,
+        "title": "BURY OUR BONES IN THE MIDNIGHT SOIL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250320520"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 25.2,
+        "publisher": "Berkley",
+        "rank": 7,
+        "rank_last_week": 7,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 46.01,
+        "publisher": "Atria",
+        "rank": 8,
+        "rank_last_week": 8,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 14.94,
+        "publisher": "Red Tower",
+        "rank": 9,
+        "rank_last_week": 9,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Lisa Jewell",
+        "description": "A man with dark secrets in his past may cause trouble for three women who did not heed the warning about him.",
+        "price": 34.43,
+        "publisher": "Atria",
+        "rank": 10,
+        "rank_last_week": 1,
+        "title": "DON'T LET HIM IN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668033876"
+          }
+        ]
+      },
+      {
+        "author": "Bill Clinton and James Patterson",
+        "description": "When President Wright\u2019s husband goes on trial for murder, a pair of journalists search for answers.",
+        "price": 46.83,
+        "publisher": "Little, Brown and Knopf",
+        "rank": 11,
+        "rank_last_week": 6,
+        "title": "THE FIRST GENTLEMAN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316565103"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Gillig",
+        "description": "Sybil Delling, who is gifted with the power of foresight, forms an alliance with a heretical knight when her sister Diviners disappear.",
+        "price": 31.01,
+        "publisher": "Orbit",
+        "rank": 12,
+        "rank_last_week": 15,
+        "title": "THE KNIGHT AND THE MOTH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316582704"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 34.83,
+        "publisher": "Simon & Schuster",
+        "rank": 13,
+        "rank_last_week": 11,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 26.19,
+        "publisher": "Holt",
+        "rank": 14,
+        "rank_last_week": 13,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Danielle Steel",
+        "description": "After her handbag is stolen during a trip to Paris, a best-selling author with a traumatic past determines not to be a victim.",
+        "price": 41.26,
+        "publisher": "Delacorte",
+        "rank": 15,
+        "rank_last_week": 3,
+        "title": "A MOTHER'S LOVE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593498736"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-07-06",
+    "published_date": "2025-07-13",
+    "next_published_date": "2025-07-20",
+    "bestsellers_date": "2025-06-28",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/647b95fc-cede-562e-b418-18ba01b560f8",
+    "books": [
+      {
+        "author": "Lisa Jewell",
+        "description": "A man with dark secrets in his past may cause trouble for three women who did not heed the warning about him.",
+        "price": 16.36,
+        "publisher": "Atria",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "DON'T LET HIM IN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668033876"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 37.52,
+        "publisher": "Ballantine",
+        "rank": 2,
+        "rank_last_week": 1,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Danielle Steel",
+        "description": "After her handbag is stolen during a trip to Paris, a best-selling author with a traumatic past determines not to be a victim.",
+        "price": 33.36,
+        "publisher": "Delacorte",
+        "rank": 3,
+        "rank_last_week": 0,
+        "title": "A MOTHER'S LOVE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593498736"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 36.34,
+        "publisher": "Scribner",
+        "rank": 4,
+        "rank_last_week": 3,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "V.E. Schwab",
+        "description": "Stories set in Santo Domingo de la Calzada in 1532, London in 1827 and Boston in 2019 explore hunger, love and rage.",
+        "price": 46.35,
+        "publisher": "Tor",
+        "rank": 5,
+        "rank_last_week": 2,
+        "title": "BURY OUR BONES IN THE MIDNIGHT SOIL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250320520"
+          }
+        ]
+      },
+      {
+        "author": "Bill Clinton and James Patterson",
+        "description": "When President Wright\u2019s husband goes on trial for murder, a pair of journalists search for answers.",
+        "price": 16.55,
+        "publisher": "Little, Brown and Knopf",
+        "rank": 6,
+        "rank_last_week": 5,
+        "title": "THE FIRST GENTLEMAN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316565103"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 29.44,
+        "publisher": "Berkley",
+        "rank": 7,
+        "rank_last_week": 6,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 39.89,
+        "publisher": "Atria",
+        "rank": 8,
+        "rank_last_week": 7,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 23.68,
+        "publisher": "Red Tower",
+        "rank": 9,
+        "rank_last_week": 8,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "R.F. Kuang",
+        "description": "The second book in the Poppy War series. The warrior Rin seeks to avenge the traitorous Empress.",
+        "price": 33.91,
+        "publisher": "Harper Voyager",
+        "rank": 10,
+        "rank_last_week": 0,
+        "title": "THE DRAGON REPUBLIC",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780063432932"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 47.51,
+        "publisher": "Simon & Schuster",
+        "rank": 11,
+        "rank_last_week": 0,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      },
+      {
+        "author": "Wally Lamb",
+        "description": "A man struggling in several areas of his life is sentenced to prison, where he encounters acts of kindness and brutality.",
+        "price": 33.1,
+        "publisher": "Marysue Rucci",
+        "rank": 12,
+        "rank_last_week": 9,
+        "title": "THE RIVER IS WAITING",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668006399"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 19.78,
+        "publisher": "Holt",
+        "rank": 13,
+        "rank_last_week": 15,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      },
+      {
+        "author": "Ocean Vuong",
+        "description": "A young man becomes the caretaker of an elderly widow and they form a bond over the course of a year.",
+        "price": 30.08,
+        "publisher": "Penguin Press",
+        "rank": 14,
+        "rank_last_week": 14,
+        "title": "THE EMPEROR OF GLADNESS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593831878"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Gillig",
+        "description": "Sybil Delling, who is gifted with the power of foresight, forms an alliance with a heretical knight when her sister Diviners disappear.",
+        "price": 35.05,
+        "publisher": "Orbit",
+        "rank": 15,
+        "rank_last_week": 12,
+        "title": "THE KNIGHT AND THE MOTH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316582704"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-06-29",
+    "published_date": "2025-07-06",
+    "next_published_date": "2025-07-13",
+    "bestsellers_date": "2025-06-21",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/639b5bef-217e-54dd-9fd6-eb72dd5e795e",
+    "books": [
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 21.41,
+        "publisher": "Ballantine",
+        "rank": 1,
+        "rank_last_week": 2,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "V.E. Schwab",
+        "description": "Stories set in Santo Domingo de la Calzada in 1532, London in 1827 and Boston in 2019 explore hunger, love and rage.",
+        "price": 21.06,
+        "publisher": "Tor",
+        "rank": 2,
+        "rank_last_week": 1,
+        "title": "BURY OUR BONES IN THE MIDNIGHT SOIL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250320520"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 43.45,
+        "publisher": "Scribner",
+        "rank": 3,
+        "rank_last_week": 3,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "K.A. Linde",
+        "description": "The second book in the Oak & Holly Cycle. A thief and a warlock with a complicated relationship try to steal an ancient artifact together.",
+        "price": 13.54,
+        "publisher": "Red Tower",
+        "rank": 4,
+        "rank_last_week": 0,
+        "title": "THE ROBIN ON THE OAK THRONE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649378521"
+          }
+        ]
+      },
+      {
+        "author": "Bill Clinton and James Patterson",
+        "description": "When President Wright\u2019s husband goes on trial for murder, a pair of journalists search for answers.",
+        "price": 47.09,
+        "publisher": "Little, Brown and Knopf",
+        "rank": 5,
+        "rank_last_week": 4,
+        "title": "THE FIRST GENTLEMAN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316565103"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 36.99,
+        "publisher": "Berkley",
+        "rank": 6,
+        "rank_last_week": 7,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 34.08,
+        "publisher": "Atria",
+        "rank": 7,
+        "rank_last_week": 10,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 14.01,
+        "publisher": "Red Tower",
+        "rank": 8,
+        "rank_last_week": 11,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Wally Lamb",
+        "description": "A man struggling in several areas of his life is sentenced to prison, where he encounters acts of kindness and brutality.",
+        "price": 20.98,
+        "publisher": "Marysue Rucci",
+        "rank": 9,
+        "rank_last_week": 6,
+        "title": "THE RIVER IS WAITING",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668006399"
+          }
+        ]
+      },
+      {
+        "author": "Kristin Harmel",
+        "description": "When a diamond bracelet that disappeared during World War II becomes part of a museum exhibition, a jewel thief confronts her past.",
+        "price": 23.59,
+        "publisher": "Gallery",
+        "rank": 10,
+        "rank_last_week": 0,
+        "title": "THE STOLEN LIFE OF COLETTE MARCEAU",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982191733"
+          }
+        ]
+      },
+      {
+        "author": "Michael Connelly",
+        "description": "The Los Angeles County sheriff's detective Stilwell gets reassigned to Catalina Island, where he investigates a poaching case and a Jane Doe found in the harbor.",
+        "price": 28.1,
+        "publisher": "Little, Brown",
+        "rank": 11,
+        "rank_last_week": 8,
+        "title": "NIGHTSHADE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316588485"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Gillig",
+        "description": "Sybil Delling, who is gifted with the power of foresight, forms an alliance with a heretical knight when her sister Diviners disappear.",
+        "price": 19.04,
+        "publisher": "Orbit",
+        "rank": 12,
+        "rank_last_week": 13,
+        "title": "THE KNIGHT AND THE MOTH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316582704"
+          }
+        ]
+      },
+      {
+        "author": "Riley Sager",
+        "description": "The murder of a passenger on a luxury train disrupts Anna Matheson\u2019s plan to get retribution for her family\u2019s downfall.",
+        "price": 35.14,
+        "publisher": "Dutton",
+        "rank": 13,
+        "rank_last_week": 5,
+        "title": "WITH A VENGEANCE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593472408"
+          }
+        ]
+      },
+      {
+        "author": "Ocean Vuong",
+        "description": "A young man becomes the caretaker of an elderly widow and they form a bond over the course of a year.",
+        "price": 16.97,
+        "publisher": "Penguin Press",
+        "rank": 14,
+        "rank_last_week": 15,
+        "title": "THE EMPEROR OF GLADNESS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593831878"
+          }
+        ]
+      },
+      {
+        "author": "Alison Espach",
+        "description": "A woman who is down on her luck forms an unexpected bond with the bride at a wedding in Rhode Island.",
+        "price": 20.93,
+        "publisher": "Holt",
+        "rank": 15,
+        "rank_last_week": 0,
+        "title": "THE WEDDING PEOPLE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250899576"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-06-22",
+    "published_date": "2025-06-29",
+    "next_published_date": "2025-07-06",
+    "bestsellers_date": "2025-06-14",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/1665db28-c37e-59e3-98c3-117045ae9dc4",
+    "books": [
+      {
+        "author": "V.E. Schwab",
+        "description": "Stories set in Santo Domingo de la Calzada in 1532, London in 1827 and Boston in 2019 explore hunger, love and rage.",
+        "price": 23.07,
+        "publisher": "Tor",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "BURY OUR BONES IN THE MIDNIGHT SOIL",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250320520"
+          }
+        ]
+      },
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 35.71,
+        "publisher": "Ballantine",
+        "rank": 2,
+        "rank_last_week": 1,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 35.32,
+        "publisher": "Scribner",
+        "rank": 3,
+        "rank_last_week": 3,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Bill Clinton and James Patterson",
+        "description": "When President Wright\u2019s husband goes on trial for murder, a pair of journalists search for answers.",
+        "price": 37.55,
+        "publisher": "Little, Brown and Knopf",
+        "rank": 4,
+        "rank_last_week": 2,
+        "title": "THE FIRST GENTLEMAN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316565103"
+          }
+        ]
+      },
+      {
+        "author": "Riley Sager",
+        "description": "The murder of a passenger on a luxury train disrupts Anna Matheson\u2019s plan to get retribution for her family\u2019s downfall.",
+        "price": 45.71,
+        "publisher": "Dutton",
+        "rank": 5,
+        "rank_last_week": 0,
+        "title": "WITH A VENGEANCE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593472408"
+          }
+        ]
+      },
+      {
+        "author": "Wally Lamb",
+        "description": "A man struggling in several areas of his life is sentenced to prison, where he encounters acts of kindness and brutality.",
+        "price": 32.17,
+        "publisher": "Marysue Rucci",
+        "rank": 6,
+        "rank_last_week": 0,
+        "title": "THE RIVER IS WAITING",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668006399"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 34.33,
+        "publisher": "Berkley",
+        "rank": 7,
+        "rank_last_week": 4,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Michael Connelly",
+        "description": "The Los Angeles County sheriff's detective Stilwell gets reassigned to Catalina Island, where he investigates a poaching case and a Jane Doe found in the harbor.",
+        "price": 17.76,
+        "publisher": "Little, Brown",
+        "rank": 8,
+        "rank_last_week": 5,
+        "title": "NIGHTSHADE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316588485"
+          }
+        ]
+      },
+      {
+        "author": "S.A. Cosby",
+        "description": "Roman Carruthers uses his finance skills to deal with criminals and try to hold his family together.",
+        "price": 38.96,
+        "publisher": "Pine & Cedar",
+        "rank": 9,
+        "rank_last_week": 0,
+        "title": "KING OF ASHES",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250832061"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 37.35,
+        "publisher": "Atria",
+        "rank": 10,
+        "rank_last_week": 9,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 40.31,
+        "publisher": "Red Tower",
+        "rank": 11,
+        "rank_last_week": 11,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Ali Hazelwood",
+        "description": "A young professor agrees to pretend to be a third-year Ph.D. candidate\u2019s boyfriend.",
+        "price": 23.8,
+        "publisher": "Berkley",
+        "rank": 12,
+        "rank_last_week": 0,
+        "title": "THE LOVE HYPOTHESIS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593953815"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Gillig",
+        "description": "Sybil Delling, who is gifted with the power of foresight, forms an alliance with a heretical knight when her sister Diviners disappear.",
+        "price": 31.56,
+        "publisher": "Orbit",
+        "rank": 13,
+        "rank_last_week": 7,
+        "title": "THE KNIGHT AND THE MOTH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316582704"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "The story of Charles \u201cChuck\u201d Krantz\u2019s life is told in reverse order; the basis of the film.",
+        "price": 24.67,
+        "publisher": "Scribner",
+        "rank": 14,
+        "rank_last_week": 0,
+        "title": "THE LIFE OF CHUCK",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668208786"
+          }
+        ]
+      },
+      {
+        "author": "Ocean Vuong",
+        "description": "A young man becomes the caretaker of an elderly widow and they form a bond over the course of a year.",
+        "price": 42.12,
+        "publisher": "Penguin Press",
+        "rank": 15,
+        "rank_last_week": 10,
+        "title": "THE EMPEROR OF GLADNESS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593831878"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "display_name": "Hardcover Fiction",
+    "list_name": "Hardcover Fiction",
+    "list_name_encoded": "hardcover-fiction",
+    "previous_published_date": "2025-06-15",
+    "published_date": "2025-06-22",
+    "next_published_date": "2025-06-29",
+    "bestsellers_date": "2025-06-07",
+    "normal_list_ends_at": 15,
+    "updated": "WEEKLY",
+    "list_id": 1,
+    "uri": "nyt://bestsellerslist/ade19e4e-044a-54e3-9dec-e7eca37f335b",
+    "books": [
+      {
+        "author": "Taylor Jenkins Reid",
+        "description": "In the summer of 1980, Joan Goodwin begins training with a group of candidates for NASA\u2019s space shuttle program.",
+        "price": 21.98,
+        "publisher": "Ballantine",
+        "rank": 1,
+        "rank_last_week": 0,
+        "title": "ATMOSPHERE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593158715"
+          }
+        ]
+      },
+      {
+        "author": "Bill Clinton and James Patterson",
+        "description": "When President Wright\u2019s husband goes on trial for murder, a pair of journalists search for answers.",
+        "price": 44.12,
+        "publisher": "Little, Brown and Knopf",
+        "rank": 2,
+        "rank_last_week": 0,
+        "title": "THE FIRST GENTLEMAN",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316565103"
+          }
+        ]
+      },
+      {
+        "author": "Stephen King",
+        "description": "Holly Gibney does double duty by helping head off acts of retribution and protecting a women\u2019s rights activist.",
+        "price": 39.06,
+        "publisher": "Scribner",
+        "rank": 3,
+        "rank_last_week": 1,
+        "title": "NEVER FLINCH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668089330"
+          }
+        ]
+      },
+      {
+        "author": "Emily Henry",
+        "description": "A writer looking for her big break competes against a Pulitzer winner to tell the story of an octogenarian with a storied past.",
+        "price": 28.99,
+        "publisher": "Berkley",
+        "rank": 4,
+        "rank_last_week": 4,
+        "title": "GREAT BIG BEAUTIFUL LIFE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593441299"
+          }
+        ]
+      },
+      {
+        "author": "Michael Connelly",
+        "description": "The Los Angeles County sheriff's detective Stilwell gets reassigned to Catalina Island, where he investigates a poaching case and a Jane Doe found in the harbor.",
+        "price": 23.11,
+        "publisher": "Little, Brown",
+        "rank": 5,
+        "rank_last_week": 5,
+        "title": "NIGHTSHADE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316588485"
+          }
+        ]
+      },
+      {
+        "author": "Douglas Preston and Lincoln Child",
+        "description": "The fifth book in the Nora Kelly series. The discovery of a pair of skeletons sparks an investigation that runs into a dark power.",
+        "price": 19.08,
+        "publisher": "Grand Central",
+        "rank": 6,
+        "rank_last_week": 0,
+        "title": "BADLANDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781538765821"
+          }
+        ]
+      },
+      {
+        "author": "Rachel Gillig",
+        "description": "Sybil Delling, who is gifted with the power of foresight, forms an alliance with a heretical knight when her sister Diviners disappear.",
+        "price": 19.92,
+        "publisher": "Orbit",
+        "rank": 7,
+        "rank_last_week": 3,
+        "title": "THE KNIGHT AND THE MOTH",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780316582704"
+          }
+        ]
+      },
+      {
+        "author": "Nora Roberts",
+        "description": "After recovering from a gunshot, a Natural Resources police officer investigates a woman\u2019s disappearance.",
+        "price": 22.98,
+        "publisher": "St. Martin's",
+        "rank": 8,
+        "rank_last_week": 2,
+        "title": "HIDDEN NATURE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781250370853"
+          }
+        ]
+      },
+      {
+        "author": "Fredrik Backman",
+        "description": "A young woman looks into the story behind a painting that was made 25 years ago and a small group of teens depicted in it; translated by Neil Smith.",
+        "price": 41.47,
+        "publisher": "Atria",
+        "rank": 9,
+        "rank_last_week": 6,
+        "title": "MY FRIENDS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781982112820"
+          }
+        ]
+      },
+      {
+        "author": "Ocean Vuong",
+        "description": "A young man becomes the caretaker of an elderly widow and they form a bond over the course of a year.",
+        "price": 21.2,
+        "publisher": "Penguin Press",
+        "rank": 10,
+        "rank_last_week": 7,
+        "title": "THE EMPEROR OF GLADNESS",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780593831878"
+          }
+        ]
+      },
+      {
+        "author": "Rebecca Yarros",
+        "description": "The third book in the Empyrean series. As enemies gain traction, Violet Sorrengail goes beyond the Aretian wards in search of allies.",
+        "price": 34.95,
+        "publisher": "Red Tower",
+        "rank": 11,
+        "rank_last_week": 9,
+        "title": "ONYX STORM",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781649377159"
+          }
+        ]
+      },
+      {
+        "author": "Jeneva Rose",
+        "description": "Around the time of the disappearance of a woman who had a one-night stand with the attorney Sarah Morgan\u2019s new husband, police reopen the investigation into the murder of her first husband\u2019s mistress.",
+        "price": 38.67,
+        "publisher": "Blackstone",
+        "rank": 12,
+        "rank_last_week": 10,
+        "title": "THE PERFECT DIVORCE",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9798874620936"
+          }
+        ]
+      },
+      {
+        "author": "Julie Clark",
+        "description": "The daughter of a horror novelist, who was rumored to have killed his siblings when he was a teen, ghostwrites his last book.",
+        "price": 46.38,
+        "publisher": "Sourcebooks Landmark",
+        "rank": 13,
+        "rank_last_week": 0,
+        "title": "THE GHOSTWRITER",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781464221286"
+          }
+        ]
+      },
+      {
+        "author": "Percival Everett",
+        "description": "A reimagining of \u201cAdventures of Huckleberry Finn\u201d shines a different light on Mark Twain's classic, revealing new facets of the character of Jim.",
+        "price": 16.42,
+        "publisher": "Doubleday",
+        "rank": 14,
+        "rank_last_week": 11,
+        "title": "JAMES",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9780385550369"
+          }
+        ]
+      },
+      {
+        "author": "Clare Leslie Hall",
+        "description": "Beth must confront her past when the man she once loved as a teenager returns to the village with his son.",
+        "price": 18.33,
+        "publisher": "Simon & Schuster",
+        "rank": 15,
+        "rank_last_week": 13,
+        "title": "BROKEN COUNTRY",
+        "isbns": [
+          {
+            "isbn10": "",
+            "isbn13": "9781668078181"
+          }
+        ]
+      }
+    ],
+    "corrections": []
+  }
+]
